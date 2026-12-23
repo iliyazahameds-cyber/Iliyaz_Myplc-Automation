@@ -1,0 +1,15 @@
+{
+    "_comment": "Static test data shared by every environment. Override per environment in <TEST_ENV>.json, or per run with the env vars listed in .env.example.",
+    "clients": {
+        "cupc": "6824",
+        "mexico": "6265",
+        "new_file": "6265"
+    },
+    "existing_application": {
+        "application_number": "P-252956",
+        "model_number": "430940"
+    },
+    "preferred_engineer": "Adnan Yousuf",
+    "product_code_search_terms": ["1", "2"],
+    "testing_lab_search_terms": ["1"]
+}
